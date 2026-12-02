@@ -10,7 +10,7 @@ workflows:
     environment:
       groups:
         - ios_gizli   # içinde PROJECT_ZIP_URL (Secure) değişkeni olan değişken grubu
-      xcode: latest
+      xcode: 26.6   # 27.x Unity projesini arşivleyemiyor (derleme #9); #8 26.6 ile başarılı
       cocoapods: default
       ios_signing:
         distribution_type: app_store
